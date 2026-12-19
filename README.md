@@ -21,5 +21,5 @@ When a transmitter sends a zero by staying silent, an adversary can inject a sig
 
 I use **MATLAB** for channel modeling and Monte Carlo simulations.
 **Python** for machine learning.
-** Software-defined radio** for wireless testbed experiments. 
+**Software-defined radio** for wireless testbed experiments. 
 I’m also exploring federated learning for privacy-preserving wireless detection and covert communication.
