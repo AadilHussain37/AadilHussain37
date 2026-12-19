@@ -1,6 +1,6 @@
 # Aadil Hussain Lone
 
-I study how wireless receivers and autonomous systems decide which signals to trust. My research combines statistical detection, machine learning, and digital twins.
+I’m a PhD student in Electrical Engineering at King Fahd University of Petroleum & Minerals (KFUPM). My work sits at the intersection of physical-layer security, machine learning, and reconfigurable intelligent surfaces (RIS). I develop signal-processing and learning-based methods to secure wireless links, model adversaries, design RIS-aided defenses, and build practical algorithms that enhance confidentiality and reliability in 5G/6G networks. I’m particularly interested in attack-resilient design, intelligent reflecting/active surfaces, and data-driven detection at the PHY. 
 
 [ORCID](https://orcid.org/0009-0004-2469-1181) · [GitHub repositories](https://github.com/AadilHussain37?tab=repositories)
 
